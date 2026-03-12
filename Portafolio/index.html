@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mariana Rodríguez Vásquez | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Nature Background Layers -->
+    <div class="background-base"></div>
+    <div class="sun-rays"></div>
+    <div class="leaf-shadows">
+        <div class="leaf leaf-1"></div>
+        <div class="leaf leaf-2"></div>
+        <div class="leaf leaf-3"></div>
+        <div class="leaf leaf-4"></div>
+    </div>
+    <canvas id="particle-canvas"></canvas>
+
+
+    <main class="container">
+        <!-- Profile Section -->
+        <section class="profile" id="profile-section">
+            <div class="profile-header">
+                <div class="photo-container" id="photo-trigger">
+                    <img id="profile-img" src="https://api.dicebear.com/7.x/avataaars/svg?seed=Mariana" alt="Mariana">
+                    <div class="photo-overlay">
+                        <span>Upload Photo</span>
+                    </div>
+                </div>
+                <input type="file" id="photo-upload" accept="image/*" hidden>
+
+                <div class="profile-info">
+                    <h1 id="user-name" contenteditable="true">Mariana Rodríguez Vásquez</h1>
+                    <p id="user-grade" contenteditable="true">12 A2th Grade Student</p>
+                    <span class="status-badge">Available for Projects</span>
+                </div>
+            </div>
+            <p class="bio"> Student passionate, working in Neureka GS, and learning how to code. Exploring the
+                intersection of technology and biology through Python.</p>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects">
+            <h2 class="section-title">Python Exercises</h2>
+            <div class="grid">
+                <!-- Fibonacci Project Card -->
+                <div class="card" id="fibonacci-card">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <span class="icon">🌿</span>
+                            <h3>Fibonacci Sequence</h3>
+                        </div>
+                        <p>Generate N terms of the Fibonacci sequence and explore the Python logic behind it.</p>
+
+                        <div class="interactive-area">
+                            <div class="input-group">
+                                <label for="fib-input">Terms (n):</label>
+                                <input type="number" id="fib-input" placeholder="e.g. 5" min="1" max="100">
+                                <button id="fib-generate" class="btn-primary">Generate</button>
+                            </div>
+                            <div id="fib-result" class="result-display">
+                                <!-- Results will appear here -->
+                            </div>
+                        </div>
+
+                        <div class="code-toggle">
+                            <button id="toggle-code" class="btn-secondary">View Source Code</button>
+                        </div>
+
+                        <div id="code-block" class="code-container hidden">
+                            <pre><code># Simple Fibonacci Sequence Generator
+limit = int(input("Enter the maximum value: "))
+
+a = 0
+b = 1
+
+while a <= limit:
+    print(a, end=" ")
+    
+    # Calculate the next Fibonacci number
+    nth = a + b
+    # Update a and b
+    a = b
+    b = nth</code></pre>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Placeholder Cards for future projects -->
+                <div class="card placeholder">
+                    <div class="card-content">
+                        <div class="card-header">
+                            <span class="icon">🔒</span>
+                            <h3>Future Project</h3>
+                        </div>
+                        <p>Coming soon. Another step in my Python journey.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Mariana Rodríguez Vásquez • Built with Vanilla CSS & JS</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
